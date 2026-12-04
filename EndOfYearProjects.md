@@ -8,10 +8,10 @@
 Your work on the **End-of-Course Project** will make up 50 % of your final course mark. 
 
 One or teams of maximal two students can choose a project from the list below. 
-The evaluation will be based on an annotated jupyter-notebook containing your project work and a presentation/discussion of the jupyter-notebook with the jury. The **project submission deadline is January 4th, 2027 (23h59)**. And the **project presentations** 
-will take place on **Thursday January 7th, 2027 from 9h00 through 15h00**. Each presentation is limited to 10 min followed by 5 min of questions. 
+The evaluation will be based on an annotated jupyter-notebook containing your project work and a presentation/discussion of the jupyter-notebook with the jury. The **project submission deadline is January 10th, 2027 (23h59)**. And the **project presentations** 
+will take place on **Thursday January 14th, 2027 from 10h15 through 17h00**. Each presentation is limited to 10 min followed by 5 min of questions. 
 
-The evaluation jury is composed of Heike Stein, Tadeusz Kononowicz, Marcel Stimberg, and Michael Graupner. 
+The evaluation jury is composed of Tadeusz Kononowicz, Marcel Stimberg, and Michael Graupner. 
 
 The annotated jupyter-notebook can be prepared in English or French, up to the choice of the student. Same for the presentation, it can be provided in English or French. 
 
